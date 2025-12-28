@@ -1,0 +1,22 @@
+{
+  "name": "shieldtag-login",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env --watch index.js",
+    "test:register": "node scripts/register.js",
+    "test:login": "node scripts/login.js",
+    "test:check-profile": "node scripts/checkProfile.js"
+  },
+  "author": "Ari",
+  "license": "ISC",
+  "description": "A simple demo application that showcases a login mechanism using refresh tokens.",
+  "dependencies": {
+    "bcrypt": "6.0.0",
+    "dayjs": "1.11.19",
+    "express": "5.2.1",
+    "jsonwebtoken": "9.0.3",
+    "node-cron": "4.2.1"
+  }
+}
