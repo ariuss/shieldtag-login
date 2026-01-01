@@ -1,0 +1,10 @@
+{
+  "configurations": [
+    {
+      "command": "npm start",
+      "name": "Debug Mode",
+      "request": "launch",
+      "type": "node-terminal"
+    },
+  ]
+}
