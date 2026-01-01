@@ -4,7 +4,11 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "start": "node --env-file=.env --watch index.js",
+    "start": "npx concurrently \"npm run server\" \"npm run dev\" --names=server,client",
+    "server": "node --env-file=.env --watch index.js",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
     "test:register": "node scripts/register.js",
     "test:login": "node scripts/login.js",
     "test:check-profile": "node scripts/checkProfile.js"
@@ -13,10 +17,23 @@
   "license": "ISC",
   "description": "A simple demo application that showcases a login mechanism using refresh tokens.",
   "dependencies": {
+    "axios": "1.13.2",
     "bcrypt": "6.0.0",
+    "bootstrap": "5.3.8",
+    "cookie-parser": "1.4.7",
     "dayjs": "1.11.19",
     "express": "5.2.1",
+    "express-rate-limit": "8.2.1",
     "jsonwebtoken": "9.0.3",
-    "node-cron": "4.2.1"
+    "node-cron": "4.2.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-error-boundary": "6.0.1",
+    "react-router": "7.11.0",
+    "zod": "4.2.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "5.1.2",
+    "vite": "7.3.0"
   }
 }

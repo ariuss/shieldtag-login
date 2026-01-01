@@ -15,7 +15,7 @@ touch app.db
 
 ## Development Server
 
-Start the development server on http://localhost:8000:
+Start the development server on http://localhost:8000 and client on http://localhost:5173:
 
 ```bash
 npm start
